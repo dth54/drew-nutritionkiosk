@@ -1,0 +1,43 @@
+{
+  "areas":{
+    "focus":{
+      "title":"Focus",
+      "summary":"Difficulty concentrating can come from irregular energy, low protein at meals, or micronutrient gaps (iron, B12).",
+  "findings":["Steady glucose from balanced carbs + protein supports attention","Iron insufficiency links to fatigue and reduced cognitive performance","Omega-3s and healthy fats support brain cell function","Even mild low iron (low ferritin) is associated with tiredness and poorer memory"],
+      "micronutrients":[{"name":"Iron","role":"Supports oxygen delivery and energy; low stores can cause fatigue and poor concentration","foods":"Red meat, spinach, lentils, fortified cereals"},{"name":"B12","role":"Needed for nervous system function; low levels can impair cognition","foods":"Eggs, dairy, fortified plant milks, meat"}],
+  "suggestions":"Try a protein-rich breakfast (eggs or yogurt + oats) and include iron-rich veggies or legumes during the day. Consider pairing iron sources with vitamin C (fruit) to help absorption.",
+  "sources":[{"cite":"Iron and cognition (observational)","link":"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC..."},{"cite":"Protein and attention (review)","link":"https://www.hsph.harvard.edu/nutritionsource/"}]
+    },
+    "energy":{
+      "title":"Energy",
+      "summary":"Persistent low energy is often linked to poor meal timing, inadequate calories, or micronutrient shortfalls (iron, vitamin D).",
+  "findings":["Spacing meals prevents long energy gaps","Post-activity protein + carbs aid recovery","Vitamin D deficiency is associated with fatigue in some studies","Small, regular snacks (fruit + nuts) can prevent big energy drops during long study sessions"],
+      "micronutrients":[{"name":"Iron","role":"See Focus","foods":"Red meat, spinach, lentils"},{"name":"Vitamin D","role":"Supports energy regulation and sleep, deficiency links to fatigue","foods":"Fortified dairy, oily fish, sunlight exposure"}],
+  "suggestions":"Try a balanced snack 90–120 minutes into long tasks (fruit + nuts) and ensure regular sunlight or vitamin D food sources.",
+  "sources":[{"cite":"Vitamin D and fatigue (meta-analysis)","link":"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC..."}]
+    },
+    "mood":{
+      "title":"Mood",
+      "summary":"Diet quality and certain nutrients (omega‑3s, B‑vitamins, magnesium) are linked to mood and well-being.",
+  "findings":["Low omega‑3 intake correlates with higher depression risk in some studies","B‑vitamin sufficiency supports neurotransmitter synthesis","Magnesium influences nervous system regulation and sleep","Nutritional psychiatry reviews tie multiple micronutrients (zinc, magnesium, B vitamins) to mood outcomes"],
+      "micronutrients":[{"name":"Omega-3 (DHA/EPA)","role":"Supports brain health and mood regulation","foods":"Fatty fish (salmon, sardines), walnuts, flax seeds"},{"name":"Magnesium","role":"Involved in nervous system regulation and sleep","foods":"Leafy greens, nuts, whole grains"}],
+  "suggestions":"Include fatty fish twice weekly, snack on nuts and seeds, and add leafy greens to meals for magnesium.",
+  "sources":[{"cite":"Omega-3 trials and mood (review)","link":"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC..."},{"cite":"Nutritional psychiatry review","link":"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC..."}]
+    },
+    "sleep":{
+      "title":"Sleep",
+      "summary":"Sleep quality is influenced by diet patterns, micronutrients (magnesium, vitamin D), and lifestyle timing.",
+  "findings":["Magnesium and vitamin D levels have been associated with sleep quality in observational studies","High sugar and processed-food patterns are linked to poorer sleep","Consistent meal timing supports circadian rhythm","Omega-3 (DHA) supplementation showed small improvements in sleep efficiency in some RCTs"],
+      "micronutrients":[{"name":"Magnesium","role":"May help sleep onset and quality","foods":"Pumpkin seeds, spinach, almonds"},{"name":"Vitamin D","role":"Linked to sleep duration and quality","foods":"Fortified milk, fatty fish, sunlight"}],
+  "suggestions":"Reduce late-night large meals and high-sugar snacks; include magnesium-friendly foods in the evening (yogurt, nuts).",
+  "sources":[{"cite":"Magnesium and sleep (systematic review)","link":"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC..."},{"cite":"Omega-3 and sleep RCT","link":"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC..."}]
+    },
+    "learn":{
+      "title":"Learn & Explore",
+      "summary":"Browse all topics, tips, and source links if you just want to learn more broadly.",
+      "findings":["Small, consistent changes add up","Combine practical food swaps with hydration and sleep habits"],
+      "micronutrients":[],
+      "suggestions":"Explore topics above and take the quiz to see which area to focus on first."
+    }
+  }
+}

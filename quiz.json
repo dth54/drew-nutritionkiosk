@@ -1,0 +1,66 @@
+{
+  "title": "Nutrition & Everyday Performance — Quick Quiz",
+  "intro": "This short quiz helps you reflect on simple habits that affect focus, energy, and mood. Answers are educational and non-medical.",
+  "questions": [
+    {
+      "id": "breakfast",
+      "text": "How often do you skip breakfast?",
+      "type": "single",
+      "options": [
+        {"value": "never", "label": "Never"},
+        {"value": "sometimes", "label": "Sometimes"},
+        {"value": "often", "label": "Often"}
+      ],
+      "explain": "A regular breakfast with protein and whole grains helps steady blood sugar and supports early-day focus.",
+      "scores": {"never": 2, "sometimes": 1, "often": 0}
+    },
+    {
+      "id": "protein",
+      "text": "Do you include a source of protein at most meals?",
+      "type": "single",
+      "options": [
+        {"value": "usually", "label": "Usually"},
+        {"value": "sometimes", "label": "Sometimes"},
+        {"value": "rarely", "label": "Rarely"}
+      ],
+      "explain": "Protein helps slow glucose release and keeps you feeling satisfied, which supports steady attention.",
+      "scores": {"usually": 2, "sometimes": 1, "rarely": 0}
+    },
+    {
+      "id": "sleep",
+      "text": "How many hours of sleep do you typically get?",
+      "type": "single",
+      "options": [
+        {"value": "lt6", "label": "Less than 6"},
+        {"value": "6to7", "label": "6–7"},
+        {"value": "7to9", "label": "7–9"},
+        {"value": "9plus", "label": "9+"}
+      ],
+      "explain": "Sleep strongly affects mood, focus, and memory consolidation; most young adults perform best with 7–9 hours.",
+      "scores": {"lt6": 0, "6to7": 1, "7to9": 2, "9plus": 2}
+    },
+    {
+      "id": "hydration",
+      "text": "How often do you drink water during the day?",
+      "type": "single",
+      "options": [
+        {"value": "regularly", "label": "Regularly"},
+        {"value": "sometimes", "label": "Sometimes"},
+        {"value": "rarely", "label": "Rarely"}
+      ],
+      "explain": "Even mild dehydration can reduce concentration and slow thinking. Regular sips help.",
+      "scores": {"regularly": 2, "sometimes": 1, "rarely": 0}
+    }
+  ],
+  "scoring": {
+    "ranges": [
+      {"min": 0, "max": 2, "label": "Needs attention", "advice": "Try small, concrete changes: eat a protein-containing breakfast, carry a water bottle, and aim for an earlier bedtime."},
+      {"min": 3, "max": 5, "label": "On the right track", "advice": "Good habits already — target one area (sleep or protein) for steady improvement."},
+      {"min": 6, "max": 8, "label": "Doing well", "advice": "Great! Keep consistent meals, hydration, and sleep rhythm."}
+    ]
+  },
+  "sources": [
+    {"name": "Harvard T.H. Chan School of Public Health", "url": "https://www.hsph.harvard.edu/nutritionsource/"},
+    {"name": "Sleep Foundation", "url": "https://www.sleepfoundation.org"}
+  ]
+}

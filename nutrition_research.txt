@@ -1,0 +1,30 @@
+Nutrition & Everyday Performance — Research Notes
+
+Purpose
+- Short, friendly summaries to support content in the kiosk app (non-medical, educational, for college students).
+
+Key topics to cover
+- Energy & glucose: how steady carbs + protein support attention.
+- Hydration and cognition: simple link between dehydration and reduced focus.
+- Sleep and mood: how sleep quality affects mood and decision-making.
+- Recovery & timing: role of post-activity protein/carbs for recovery.
+
+Evidence & reliable sources (starter links)
+- Harvard T.H. Chan School of Public Health — Nutrition: https://www.hsph.harvard.edu/nutritionsource/
+- NIH / NLM MedlinePlus — Nutrition basics: https://medlineplus.gov/nutrition.html
+- Sleep Foundation — Sleep & cognition: https://www.sleepfoundation.org
+- Academy of Nutrition and Dietetics — Consumer resources: https://www.eatright.org
+
+Quick quiz seed ideas
+1) How often do you skip breakfast? (Never / Sometimes / Often)
+2) Do you include protein at meals? (Usually / Sometimes / Rarely)
+3) How many hours of sleep do you typically get? (<6 / 6-7 / 7-9 / 9+)
+4) How often do you drink water during the day? (Regularly / Sometimes / Rarely)
+
+Notes on language & tone
+- Keep language simple and non-authoritative. Use "suggest" and "consider."
+- Remind users content is educational, not medical advice.
+
+Possible next steps
+- Create a short bibliography file with plain-text citations.
+- Add a `quiz.json` file with the seed questions and recommended feedback messages.
